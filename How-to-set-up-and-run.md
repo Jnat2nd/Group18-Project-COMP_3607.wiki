@@ -94,7 +94,8 @@ MyProject/
 The demo package replays three scripted sessions through the real pipeline:
 mvn -pl telemetry-core compile exec: java
 
-The reports are written to telemetry-demo/ (Calculator: fully correct, BankAccount: partially correct, StudentGrades: completely incorrect). The same runs from the plugin jar:
+The reports are written to telemetry-demo/ (Calculator: fully correct, BankAccount: partially correct, StudentGrades: completely incorrect). 
+The same runs from the plugin jar:
 
 java -cp bluej-extension/target/group18-bluej-telemetry-1.0.0.jar group18.Main <output folder>
 
@@ -106,6 +107,6 @@ Maven builds only telemetry-core - lib/bluej.jar is missing; see step 4
 
 Reports contain STUDENT_ID_PLACEHOLDER - Set the ID in Tools > Preferences > Extensions; it applies to new sessions
 
-No console output summary for runs - Open BlueJ's terminal window (View > Show Terminal) at least once mvn verify fails on coverage - A change lowered line coverage below 75%; add tests (see telemetry-core/target/site/jacoco/index.html)
+No console output summary for runs - Open BlueJ's terminal window (View > Show Terminal) at least once mvn verify fails on coverage - A change lowered line coverage below 75%; add tests 
 
 Export dialog says there is no open project - Open a project first; exports cover the current project
