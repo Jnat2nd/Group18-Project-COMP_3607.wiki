@@ -24,3 +24,6 @@ A few other design decisions apply across the system:
 - The plugin never reads the system time directly. A `Clock` is injected everywhere, so time-based figures can be tested to the millisecond.
 - Exact keystroke edits from BlueJ's `DocumentListener` are combined with source snapshots taken every ten seconds. The snapshots pick up lifecycle changes and edits made outside BlueJ's editor.
 - Reports are written to a temporary file and then moved into place, so a crash never leaves a half-written report.
+
+CLass Diagram
+[pdf.pdf](https://github.com/user-attachments/files/35121404/pdf.pdf)
